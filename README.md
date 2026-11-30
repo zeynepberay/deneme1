@@ -3,7 +3,7 @@ Bu depo Github'ı öğrenirken oluşturduğum ilk depo.
 
 
 
-![siyah](black.png)
+![siyah](black.jpg)
 ##Hakkımda
 - **Bölüm:** Bilgisayar Mühendisliği
 - **En çok merak etiiğim konu:** Yapay zeka
