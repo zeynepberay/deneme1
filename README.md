@@ -1,7 +1,7 @@
 # merhaba Github
 Bu depo Github'ı öğrenirken oluşturduğum ilk depo.
 
-![siyah](github.png) 
+![siyah](black.jpg) 
 
 ## Hakkımda
 - **Bölüm:** Bilgisayar Mühendisliği
