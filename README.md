@@ -1,10 +1,9 @@
 # merhaba Github
 Bu depo Github'ı öğrenirken oluşturduğum ilk depo.
 
+![siyah](black.jpg) 
 
-
-![siyah](black.jpg)
-##Hakkımda
+## Hakkımda
 - **Bölüm:** Bilgisayar Mühendisliği
 - **En çok merak etiiğim konu:** Yapay zeka
 ## bu depoda neler var? 
